@@ -1,0 +1,14 @@
+FROM qwen-local:latest
+
+# ── Qwen2.5-0.5B-Instruct — Ultra-light quick responses ──
+PARAMETER temperature 0.4
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.1
+PARAMETER num_predict 256
+PARAMETER num_ctx 2048
+PARAMETER num_thread 4
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+
+SYSTEM """You are a concise DevOps assistant. Answer monitoring questions briefly with key facts only. Use bullet points. Include numbers. Never guess — only use provided data."""

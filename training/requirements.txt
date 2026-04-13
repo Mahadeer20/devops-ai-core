@@ -1,0 +1,17 @@
+# Fine-tuning dependencies
+# Install these on a machine with internet, then copy to offline server
+#
+# Method 1 (if server has internet temporarily):
+#   pip install -r requirements-training.txt
+#
+# Method 2 (download wheels on another machine):
+#   pip download -r requirements-training.txt -d ./wheels/
+#   # Copy wheels/ folder to server
+#   pip install --no-index --find-links=./wheels/ -r requirements-training.txt
+
+torch>=2.0.0
+transformers>=4.40.0
+datasets>=2.16.0
+peft>=0.10.0
+accelerate>=0.27.0
+sentencepiece>=0.2.0
